@@ -1,0 +1,91 @@
+<html>
+    <head>
+        <title>Primer página</title>
+    </head>
+    <body>
+        <h1>Atributos</h1>
+        <h2>DOM (Domuent Object Model)</h2>
+        <form method="post">
+            <input type="text" value="primer texto" id="t1" name="texto1" title="Escribe el nombre"/> Escribe el nombre
+
+
+            <input type="radio" id="r1" name="sexo"/>masculino
+            <input type="radio" id="r2" name="sexo"/>femenino 
+
+
+            <select id="select1">
+                <option value="1" selected>Elemento 1</option>
+                <option value="1" selected>Elemento 2</option>
+                <option value="1" selected>Elemento 3</option>
+            
+
+            <!-- La diferencia entre los checkbox con tipo input y tipo label es que en el tipo label da una mejor experiencia ya que al clickear sobre el nombre de "check3 en este caso tambien marca la casilla" -->
+            <input type="checkbox" id="check1" value="1"/>check1
+            <input type="checkbox" id="check2" checked/>check2
+            <label for="check3">
+                <input type="checkbox" id="check3">check3
+            </label>
+
+            
+
+            <textarea id="textarea1"></textarea>
+
+
+            <button type="button" id="btn1">Presioname</button>
+
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Columna1</th>
+                        <th>Columna2</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Valor 1</td>
+                        <td>Valor 2</td>
+                    </tr>
+                    <tr>
+                    <td colspan="2">Valor 1+2</td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+            <ol>
+                <li>Elemento 1</li>
+                <li>Elemento 2</li>
+                <li>Elemento 3</li>
+                <li>Elemento 4
+                    <ol>
+                        <li>Elemento 4.1</li>
+                        <li>Elemento 4.2</li>
+                        <li>Elemento 4.3</li>
+                    </ol>
+                </li>
+                <li>Elemento 5</li>
+                
+                <ul>
+                    <li>Actividad 1</li>
+                    <li>Actividad 2</li>
+                    <li>Actividad 3
+                        <ul>
+                            <li>Ejercicio 1
+                                <ul>
+                                    <li>Examen 1</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li>Actividad 4</li>
+                </ul>
+
+
+
+            </ol>
+
+    </body>
+
+
+</html>
